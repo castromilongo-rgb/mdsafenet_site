@@ -1,0 +1,1 @@
+Coloque o ficheiro do logo com o nome logo.png na mesma pasta do index.html
