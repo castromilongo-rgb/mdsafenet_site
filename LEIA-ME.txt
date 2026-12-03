@@ -1,0 +1,30 @@
+MDSafeNet — Website institucional
+===================================
+
+Ficheiros:
+- index.html: estrutura e conteúdo do site
+- style.css: identidade visual, layout responsivo e animações CSS
+- script.js: menu mobile, animações de entrada, ano automático e formulário WhatsApp
+- assets/logo-safenet.webp: logótipo fornecido
+- solucoes/<nome>/index.html: uma página por solução (8 no total)
+- solucoes/solucoes.css: estilos extra das páginas de solução (reutilizam style.css)
+
+Como visualizar:
+1. Extraia o ZIP.
+2. Mantenha a pasta assets junto dos três ficheiros.
+3. Abra index.html num navegador.
+
+Antes de publicar:
+- Confirme que os números, e-mail, morada e lista de serviços estão correctos.
+- O formulário não envia e-mail nem guarda dados: prepara uma mensagem no WhatsApp comercial.
+- O número de destino do formulário está definido em script.js na constante WHATSAPP_NUMBER.
+- Para colocar online, carregue a pasta completa para o alojamento do domínio mdsafenet.it.ao.
+- O site usa Google Fonts; é necessária ligação à Internet para carregar essas fontes. O restante site é estático.
+
+Este pacote não inclui backend, painel de administração, base de dados ou alojamento.
+
+Revisão visual: logótipo incorporado directamente no HTML para evitar imagens quebradas por caminhos de assets incorrectos; tipografia aumentada para melhor leitura.
+
+Subpáginas de soluções: textos e ilustrações SVG criados a partir das descrições do site. Reveja o âmbito de cada solução antes de publicar.
+
+Ilustrações de equipa: técnicos desenhados em SVG (inline nas páginas), com o símbolo da MDSafeNet na farda. Faixa "Equipa em campo" no index.html (id="equipa").
