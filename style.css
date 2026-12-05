@@ -45,7 +45,7 @@ body{font-size:16px}
 /* Segurança flutuante */
 .hero-visual .chip-two {
   position: absolute;
-  left: 30px;
+  left: 50px;
   bottom: 115px;
   width: 145px;
   height: 44px;
