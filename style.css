@@ -42,9 +42,14 @@ body{font-size:16px}
 @media(max-width:800px){.team-card{padding:30px 22px 0}.team-head{grid-template-columns:1fr;gap:14px}.team-art{margin:0 -22px;overflow-x:auto}.team-svg{min-width:640px}}
 /* Desce o popup "Segurança" para não tapar o texto */
 
-.hero-visual .chip-two {
-  position: absolute;
-  top: 55px;
-  transform: none;
-  z-index: 10;
+/* Seguranço — posição do popup no canto inferior esquerdo */
+.chip-two {
+  position: absolute !important;
+  left: 0 !important;
+  top: auto !important;
+  bottom: 48px !important;
+  right: auto !important;
+  transform: none !important;
+  margin: 0 !important;
+  z-index: 20;
 }
