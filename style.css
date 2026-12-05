@@ -41,6 +41,10 @@ body{font-size:16px}
 .team-art{margin:0 -44px}.team-svg{width:100%;height:auto;display:block}
 @media(max-width:800px){.team-card{padding:30px 22px 0}.team-head{grid-template-columns:1fr;gap:14px}.team-art{margin:0 -22px;overflow-x:auto}.team-svg{min-width:640px}}
 /* Desce o popup "Segurança" para não tapar o texto */
-.chip-two {
-  margin-top: 55px;
+
+.hero-visual .chip-two {
+  position: absolute;
+  top: 55px;
+  transform: none;
+  z-index: 10;
 }
