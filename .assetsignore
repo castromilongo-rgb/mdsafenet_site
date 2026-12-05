@@ -1,0 +1,7 @@
+wrangler.jsonc
+README.md
+LEIA-ME.txt
+PASSO-A-PASSO.md
+.assetsignore
+src
+node_modules

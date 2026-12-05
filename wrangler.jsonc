@@ -1,0 +1,22 @@
+{
+  "name": "mdsafenet",
+  "main": "src/index.js",
+  "compatibility_date": "2026-12-01",
+  "assets": {
+    "directory": ".",
+    "binding": "ASSETS",
+    "run_worker_first": ["/api/*"]
+  },
+  "d1_databases": [
+    {
+      "binding": "DB",
+      "database_name": "mdsafenet-db",
+      "database_id": "bb1f5cda-2be4-4056-ae82-472ef9776f14"
+    }
+  ],
+  "vars": {
+    "TO_EMAIL": "comercial@mdsafenet.it.ao",
+    "FROM_EMAIL": "site@mdsafenet.it.ao",
+    "CAMBIO_USD": "912"
+  }
+}
