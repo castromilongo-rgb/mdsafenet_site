@@ -46,8 +46,8 @@ body{font-size:16px}
 .hero-visual .chip-two {
   position: absolute;
   left: -25px;
-  bottom: 50px;
-  width: 150px;
+  bottom: 45px;
+  width: 145px;
   height: 44px;
   transform: none;
   z-index: 15;
